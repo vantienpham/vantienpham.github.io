@@ -17,7 +17,7 @@ nav_order: 4
 
 ## reviewing activities
 
-- 82 journal reviews across 36 journals
+- 84 journal reviews across 36 journals
 - 45 conference reviews across 8 conferences
 
 ### journals
@@ -26,7 +26,7 @@ nav_order: 4
 |-------|:-------:|
 | [IEEE Transactions on Pattern Analysis and Machine Intelligence](/assets/pdf/ReviewerCertificates/TPAMI.pdf) | [1](https://publons.com/wos-op/review/author/09gpACcr/) |
 | [IEEE Transactions on Signal Processing](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=78) | [1](https://publons.com/wos-op/review/author/eKEG88xN/) |
-| [Neural Networks](https://www.sciencedirect.com/journal/neural-networks) | [9](/assets/pdf/ReviewerCertificates/Certificate_NN_Recognised.pdf) |
+| [Neural Networks](https://www.sciencedirect.com/journal/neural-networks) | [10](/assets/pdf/ReviewerCertificates/Certificate_NN_Recognised.pdf) |
 | [Pattern Recognition](https://www.sciencedirect.com/journal/pattern-recognition) | [2](/assets/pdf/ReviewerCertificates/Certificate_PR_Recognised.pdf) |
 | [Machine Learning](https://link.springer.com/journal/10994) | [1](/assets/pdf/ReviewerCertificates/Machine Learning.pdf) |
 | [ACM Computing Surveys](https://dl.acm.org/journal/csur) | [1](https://publons.com/wos-op/review/author/AqWj1rCD/) |
@@ -36,7 +36,7 @@ nav_order: 4
 | [Engineering Applications of Artificial Intelligence](https://www.sciencedirect.com/journal/engineering-applications-of-artificial-intelligence) | [2](/assets/pdf/ReviewerCertificates/EAAI.pdf) |
 | [Artificial Intelligence Review](https://link.springer.com/journal/10462) | [3](/assets/pdf/ReviewerCertificates/Artificial Intelligence Review.pdf) |
 | [Quantum Machine Intelligence](https://link.springer.com/journal/42484) | [1](/assets/pdf/ReviewerCertificates/Quantum Machine Intelligence.pdf) |
-| [IEEE Signal Processing Letters](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=97) | [10](https://publons.com/wos-op/review/author/kD3Ki7VQ/) |
+| [IEEE Signal Processing Letters](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=97) | [11](https://publons.com/wos-op/review/author/kD3Ki7VQ/) |
 | [Cluster Computing](https://link.springer.com/journal/10586) | [1](/assets/pdf/ReviewerCertificates/Cluster Computing.pdf) |
 | [International Journal of Machine Learning and Cybernetics](https://link.springer.com/journal/13042) | [1](/assets/pdf/ReviewerCertificates/International Journal of Machine Learning and Cybernetics.pdf) |
 | [Frontiers in Artificial Intelligence](https://www.frontiersin.org/journals/artificial-intelligence) | [1](https://publons.com/wos-op/review/author/UJ48Aeq5/) |
