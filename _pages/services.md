@@ -17,7 +17,7 @@ nav_order: 4
 
 ## reviewing activities
 
-- 85 journal reviews across 36 journals
+- 88 journal reviews across 36 journals
 - 45 conference reviews across 8 conferences
 
 ### journals
@@ -46,7 +46,7 @@ nav_order: 4
 | [The Journal of Supercomputing](https://link.springer.com/journal/11227) | [2](/assets/pdf/ReviewerCertificates/TJS.pdf) |
 | [Discover Computing](https://link.springer.com/journal/10791) | [1](/assets/pdf/ReviewerCertificates/Discover Cybersecurity.pdf) |
 | [Discover Cybersecurity](https://link.springer.com/journal/11227) | [1](/assets/pdf/ReviewerCertificates/Discover Cybersecurity.pdf) |
-| [Scientific Reports](https://www.nature.com/srep/) | [7](/assets/pdf/ReviewerCertificates/Scientific Reports.pdf) |
+| [Scientific Reports](https://www.nature.com/srep/) | [10](/assets/pdf/ReviewerCertificates/Scientific Reports.pdf) |
 | [Mathematics](https://www.mdpi.com/journal/mathematics) | [1](/assets/pdf/ReviewerCertificates/Mathematics.pdf) |
 | [Algorithms](https://www.mdpi.com/journal/algorithms) | [5](/assets/pdf/ReviewerCertificates/Algorithms.pdf) |
 | [Applied Sciences](https://www.mdpi.com/journal/applsci) | [1](/assets/pdf/ReviewerCertificates/Mathematics.pdf) |
