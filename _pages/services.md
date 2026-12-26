@@ -36,7 +36,6 @@ nav_order: 4
 | [IEEE Signal Processing Letters](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=97) | [11](https://publons.com/wos-op/review/author/kD3Ki7VQ/) |
 | [Cluster Computing](https://link.springer.com/journal/10586) | [1](/assets/pdf/ReviewerCertificates/Cluster Computing.pdf) |
 | [International Journal of Machine Learning and Cybernetics](https://link.springer.com/journal/13042) | [1](/assets/pdf/ReviewerCertificates/International Journal of Machine Learning and Cybernetics.pdf) |
-| [Information Processing & Management](https://www.sciencedirect.com/journal/information-processing-and-management) | [1](/assets/pdf/ReviewerCertificates/Certificate_IPM_Recognised.pdf) |
 
 ---
 
