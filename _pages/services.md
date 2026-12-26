@@ -17,9 +17,6 @@ nav_order: 4
 
 ## reviewing activities
 
-- 88 journal reviews across 36 journals
-- 45 conference reviews across 8 conferences
-
 ### journals
 
 | Venue | Reviews |
@@ -39,27 +36,7 @@ nav_order: 4
 | [IEEE Signal Processing Letters](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=97) | [11](https://publons.com/wos-op/review/author/kD3Ki7VQ/) |
 | [Cluster Computing](https://link.springer.com/journal/10586) | [1](/assets/pdf/ReviewerCertificates/Cluster Computing.pdf) |
 | [International Journal of Machine Learning and Cybernetics](https://link.springer.com/journal/13042) | [1](/assets/pdf/ReviewerCertificates/International Journal of Machine Learning and Cybernetics.pdf) |
-| [Frontiers in Artificial Intelligence](https://www.frontiersin.org/journals/artificial-intelligence) | [1](https://publons.com/wos-op/review/author/UJ48Aeq5/) |
 | [Information Processing & Management](https://www.sciencedirect.com/journal/information-processing-and-management) | [1](/assets/pdf/ReviewerCertificates/Certificate_IPM_Recognised.pdf) |
-| [Neural Processing Letters](https://link.springer.com/journal/11063) | [1](/assets/pdf/ReviewerCertificates/NPL.pdf) |
-| [Pattern Analysis and Applications](https://link.springer.com/journal/10044) | [2](/assets/pdf/ReviewerCertificates/PAA.pdf) |
-| [The Journal of Supercomputing](https://link.springer.com/journal/11227) | [2](/assets/pdf/ReviewerCertificates/TJS.pdf) |
-| [Discover Computing](https://link.springer.com/journal/10791) | [1](/assets/pdf/ReviewerCertificates/Discover Cybersecurity.pdf) |
-| [Discover Cybersecurity](https://link.springer.com/journal/11227) | [1](/assets/pdf/ReviewerCertificates/Discover Cybersecurity.pdf) |
-| [Scientific Reports](https://www.nature.com/srep/) | [10](/assets/pdf/ReviewerCertificates/Scientific Reports.pdf) |
-| [Mathematics](https://www.mdpi.com/journal/mathematics) | [1](/assets/pdf/ReviewerCertificates/Mathematics.pdf) |
-| [Algorithms](https://www.mdpi.com/journal/algorithms) | [5](/assets/pdf/ReviewerCertificates/Algorithms.pdf) |
-| [Applied Sciences](https://www.mdpi.com/journal/applsci) | [1](/assets/pdf/ReviewerCertificates/Mathematics.pdf) |
-| [Electronics](https://www.mdpi.com/journal/electronics) | [2](/assets/pdf/ReviewerCertificates/Electronics.pdf) |
-| [Entropy](https://www.mdpi.com/journal/entropy) | [1](/assets/pdf/ReviewerCertificates/Entropy.pdf) |
-| [Biomimetics](https://www.mdpi.com/journal/biomimetics) | [1](/assets/pdf/ReviewerCertificates/Biomimetics.pdf) |
-| [Signals](https://www.mdpi.com/journal/signals) | [1](/assets/pdf/ReviewerCertificates/Algorithms.pdf) |
-| [AgriEngineering](https://www.mdpi.com/journal/agriengineering) | [1](/assets/pdf/ReviewerCertificates/AgriEngineering.pdf) |
-| [Multimedia Systems](https://link.springer.com/journal/530) | [3](/assets/pdf/ReviewerCertificates/Multimedia Systems.pdf) |
-| [Journal of King Saud University Computer and Information Sciences](https://link.springer.com/journal/44443) | [4](/assets/pdf/ReviewerCertificates/Journal of King Saud University Computer and Information Sciences.pdf) |
-| [Signal, Image and Video Processing](https://link.springer.com/journal/11760) | [2](/assets/pdf/ReviewerCertificates/Signal Image and Video Processing.pdf) |
-| [npj Heritage Science](https://www.nature.com/npjheritagesci/) | [2](/assets/pdf/ReviewerCertificates/npj Heritage Science.pdf) |
-| [Jordanian Journal of Computers and Information Technology](https://www.jjcit.org/) | [1](/assets/pdf/ReviewerCertificates/Jordanian Journal Of Computers And Information Technology.pdf) |
 
 ---
 
